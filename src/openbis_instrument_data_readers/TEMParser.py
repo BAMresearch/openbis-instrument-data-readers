@@ -17,7 +17,7 @@ from datetime import datetime
 
 import h5py
 import numpy as np
-from bam_masterdata.datamodel.activities import Tem
+from bam_masterdata.datamodel.v0.activities import Tem
 from bam_masterdata.metadata.entities import CollectionType
 from bam_masterdata.parsing import AbstractParser
 from structlog._config import BoundLoggerLazyProxy

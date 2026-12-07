@@ -15,7 +15,7 @@ import sys
 from datetime import datetime
 
 import numpy as np
-from bam_masterdata.datamodel.activities import Sem
+from bam_masterdata.datamodel.v0.activities import Sem
 from bam_masterdata.parsing import AbstractParser
 
 from .utils import metadata_to_instance

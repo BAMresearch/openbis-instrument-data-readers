@@ -13,7 +13,7 @@
 
 from datetime import datetime
 
-from bam_masterdata.datamodel.activities import Ftir
+from bam_masterdata.datamodel.v0.activities import Ftir
 from bam_masterdata.metadata.entities import CollectionType
 from bam_masterdata.parsing import AbstractParser
 
