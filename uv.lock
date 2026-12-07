@@ -374,8 +374,10 @@ name = "openbis-instrument-data-readers"
 source = { editable = "." }
 dependencies = [
     { name = "bam-masterdata" },
+    { name = "h5py" },
     { name = "nmrglue" },
     { name = "numpy" },
+    { name = "structlog" },
 ]
 
 [package.optional-dependencies]
@@ -389,12 +391,14 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "bam-masterdata", specifier = ">=0.18.0" },
+    { name = "h5py" },
     { name = "nmrglue" },
     { name = "numpy" },
     { name = "pytest", marker = "extra == 'dev'" },
     { name = "pytest-cov", marker = "extra == 'dev'" },
     { name = "pytest-timeout", marker = "extra == 'dev'" },
     { name = "ruff", marker = "extra == 'dev'" },
+    { name = "structlog" },
 ]
 provides-extras = ["dev"]
 

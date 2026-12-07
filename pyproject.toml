@@ -29,8 +29,10 @@ maintainers = [
 license = { file = "LICENSE" }
 dependencies = [
   "bam-masterdata>=0.18.0",
+  "h5py",
   "nmrglue",
-  "numpy"
+  "numpy",
+  "structlog",
 ]
 
 [project.urls]
